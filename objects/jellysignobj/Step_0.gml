@@ -1,0 +1,1 @@
+message_show = place_meeting(x, y, playerobj) || place_meeting(x, y, shiftplayerobj);

@@ -20,6 +20,7 @@ var grounded = place_meeting(x, y + 1, solidobj) || on_oneway;
 // Jump 
 if(jump_key && grounded){
 	vspd = jump_speed;
+	audio_play_sound(jumpsnd, 10, false);
 	image_index = 0;
 	jumping = true;
 	sprite_index = player_jump;
@@ -69,12 +70,14 @@ else {
 
 // Shift
 if(shift_key){
+	audio_play_sound(shiftsnd, 5, false);
 	instance_create_layer(x, y, "PlayerInstance", shiftplayerobj);
 	instance_destroy();
 }
 
 // Death
 if(y > room_height) {
+	audio_play_sound(deathsnd, 10, false);
 	instance_create_layer(x, y, "PlayerInstance", playerdeathobj);
 	instance_destroy();
 	room_restart();

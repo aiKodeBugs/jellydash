@@ -1,0 +1,1 @@
+message_text = "Go to the \n portal.";

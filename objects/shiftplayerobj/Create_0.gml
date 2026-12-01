@@ -2,7 +2,7 @@
 // Speeds
 hspd = 2.5;				// Horizontal speed
 vspd = 0;				// Vertical speed
-dash_speed = 7;			// Dash speed
+dash_speed = 10;			// Dash speed
 dash_cd_timer = 0;		// Dash countdown
 dash_cd = 10;			// Dash cooldown
 dash_timer = 0;			// Dash timer

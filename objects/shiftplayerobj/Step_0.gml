@@ -24,6 +24,7 @@ if(dash_cd_timer > 0){
 // Dash
 if(dash_key && !dashing && dash_cd_timer <= 0){
 	dashing = true;
+	audio_play_sound(dashsnd, 10, false);
 	dash_timer = dash_dur;
 	dash_cd_timer = dash_cd;
 	vspd = 0;
@@ -53,6 +54,29 @@ if(dashing){
 		dashing = false;	
 	}
 } else {
+	
+	// Handling getting into the Shift Blocks
+	if (place_meeting(x, y, solidshiftobj) || place_meeting(x, y, solidobj)) {
+		var max_push = 32;
+		var pushed = false;
+		
+		for(var dist = 1; dist <= max_push && !pushed; dist++){
+			var dirs_x = [-dist, dist, 0, 0];
+        var dirs_y = [0, 0, -dist, dist];
+
+	        for (var i = 0; i < 4; i++) {
+	            var test_x = x + dirs_x[i];
+	            var test_y = y + dirs_y[i];
+
+	            if (!place_meeting(test_x, test_y, solidshiftobj) && !place_meeting(test_x, test_y, solidobj)) {
+	                x = test_x;
+	                y = test_y;
+	                pushed = true;
+	                break;
+				}
+			}
+		}
+	}
 	
 	// One-Way Collision
 	if (vspd > 0) {
@@ -96,6 +120,7 @@ if(dashing){
 
 // Shift
 if(shift_key){
+	audio_play_sound(shiftsnd, 5, false);
 	instance_create_layer(x, y, "PlayerInstance", playerobj);
 	instance_destroy();
 	
@@ -103,6 +128,7 @@ if(shift_key){
 
 // Death
 if(y > room_height) {
+	audio_play_sound(deathsnd, 10, false);
 	instance_create_layer(x, y, "PlayerInstance", deathshiftobj);
 	instance_destroy();
 	room_restart();

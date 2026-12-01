@@ -1,0 +1,1 @@
+message_text = "Press A or D\n to walk.";
