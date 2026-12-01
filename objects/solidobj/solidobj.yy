@@ -6,8 +6,8 @@
   "name":"solidobj",
   "overriddenProperties":[],
   "parent":{
-    "name":"Objects",
-    "path":"folders/Objects.yy",
+    "name":"solid",
+    "path":"folders/Objects/solid.yy",
   },
   "parentObjectId":null,
   "persistent":false,

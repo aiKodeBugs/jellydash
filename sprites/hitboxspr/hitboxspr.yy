@@ -25,8 +25,8 @@
   "nineSlice":null,
   "origin":7,
   "parent":{
-    "name":"playerspr",
-    "path":"folders/Sprites/playerspr.yy",
+    "name":"solidsspr",
+    "path":"folders/Sprites/solidsspr.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",
