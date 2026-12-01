@@ -1,11 +1,11 @@
 {
   "FolderOrderSettings":[
-    {"name":"Sounds","order":22,"path":"folders/Sounds.yy",},
     {"name":"Objects","order":8,"path":"folders/Objects.yy",},
     {"name":"player","order":9,"path":"folders/Objects/player.yy",},
     {"name":"shiftplayer","order":10,"path":"folders/Objects/shiftplayer.yy",},
     {"name":"solid","order":11,"path":"folders/Objects/solid.yy",},
     {"name":"Rooms","order":9,"path":"folders/Rooms.yy",},
+    {"name":"Sounds","order":22,"path":"folders/Sounds.yy",},
     {"name":"Sprites","order":7,"path":"folders/Sprites.yy",},
     {"name":"playerspr","order":1,"path":"folders/Sprites/playerspr.yy",},
     {"name":"shiftplayerspr","order":2,"path":"folders/Sprites/shiftplayerspr.yy",},
